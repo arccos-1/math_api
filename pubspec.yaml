@@ -1,0 +1,19 @@
+name: math_api
+description: An empty conduit application.
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  build_runner: ^2.10.1
+  conduit: ^6.0.0
+  conduit_core: ^6.0.0
+  hive_ce: ^2.15.1
+  hive_ce_generator: ^1.10.0
+  uuid: ^4.5.2
+
+dev_dependencies:
+  test: ^1.25.2
+  conduit_test: ^6.0.0
